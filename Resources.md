@@ -6,6 +6,9 @@
 
 All resources have general attributes.
 
+- `action`
+  - Symbol or Array
+  - If you would like to execute multiple actions, the action can be an array of symbols.
 - `only_if`
   - String
   - If `only_if` command exits with non-zero status, the resource will not be executed.
