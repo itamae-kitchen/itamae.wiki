@@ -1,6 +1,6 @@
-Itamae has Chef-like definitions feature.
+Itamae has Chef-like _definitions_ feature.
 
-You can define a resource with multiple resources:
+You can define _definition_ with a collection of multiple resources, like:
 
 ```ruby
 define :install_and_enable_package, version: nil do
@@ -23,4 +23,4 @@ install_and_enable_package 'nginx' do
 end
 ```
 
-Note that the definition should be before using it.
+Note that a `define` should be done before using it.
