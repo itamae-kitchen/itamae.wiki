@@ -1,3 +1,4 @@
 Welcome to the itamae wiki!
 
-- [Overview](https://github.com/ryotarai/itamae/wiki/Overview)
+- [Resources](https://github.com/ryotarai/itamae/wiki/Resources)
+- [Definitions](https://github.com/ryotarai/itamae/wiki/Definitions)
