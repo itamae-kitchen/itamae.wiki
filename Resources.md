@@ -2,13 +2,13 @@
 
 - [execute Resource](https://github.com/ryotarai/itamae/wiki/Resources-execute)
 
-## General Attributes
+## Common Attributes
 
-All resources have general attributes.
+All resource types have the following common attributes.
 
 - `action`
-  - Symbol or Array
-  - If you would like to execute multiple actions, the action can be an array of symbols.
+  - Symbol, Array
+  - If you would like to execute multiple actions, the action can be an Array of Symbols.
 - `only_if`
   - String
   - If `only_if` command exits with non-zero status, the resource will not be executed.
