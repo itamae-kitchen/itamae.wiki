@@ -1,6 +1,16 @@
 ## Resource Type
 
+- [directory Resource](https://github.com/ryotarai/itamae/wiki/Resources-directory)
 - [execute Resource](https://github.com/ryotarai/itamae/wiki/Resources-execute)
+- [file Resource](https://github.com/ryotarai/itamae/wiki/Resources-file)
+- [git Resource](https://github.com/ryotarai/itamae/wiki/Resources-git)
+- [local_ruby_block Resource](https://github.com/ryotarai/itamae/wiki/Resources-local_ruby_block)
+- [mail_alias Resource](https://github.com/ryotarai/itamae/wiki/Resources-mail_alias)
+- [package Resource](https://github.com/ryotarai/itamae/wiki/Resources-package)
+- [remote_file Resource](https://github.com/ryotarai/itamae/wiki/Resources-remote_file)
+- [service Resource](https://github.com/ryotarai/itamae/wiki/Resources-service)
+- [template Resource](https://github.com/ryotarai/itamae/wiki/Resources-template)
+- [user Resource](https://github.com/ryotarai/itamae/wiki/Resources-user)
 
 ## Common Attributes
 
