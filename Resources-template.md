@@ -29,6 +29,6 @@ Hello, World
 
 - `path`
   - Destination file path (If this is not specified, the resource name will be used.)
-- `source`
+- `source` (required)
   - Template ERB file.
   - It can be relative path from the directory that the recipe exists.
