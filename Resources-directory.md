@@ -13,3 +13,6 @@ end
 - `create` (default)
 
 ## Attributes
+
+- `path`
+  - Directory's path (If this is not specified, the resource name will be used.)
