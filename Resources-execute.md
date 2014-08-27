@@ -9,6 +9,10 @@ execute "create a empty file" do
 end
 ```
 
+## Actions
+
+- `run` (default)
+
 ## Attributes
 
 - `command`
