@@ -5,5 +5,6 @@ Welcome to the itamae wiki!
 - [Including Recipes](https://github.com/ryotarai/itamae/wiki/Including-Recipes)
 - [Node Attributes](https://github.com/ryotarai/itamae/wiki/Node-Attributes)
 - [Ohai Integration](https://github.com/ryotarai/itamae/wiki/Ohai-Integration)
-- [Recipe Plugins](https://github.com/ryotarai/itamae/wiki/Recipe-Plugins)
-- [Resource Plugins](https://github.com/ryotarai/itamae/wiki/Resource-Plugins)
+- Plugins
+  - [Recipe Plugins](https://github.com/ryotarai/itamae/wiki/Recipe-Plugins)
+  - [Resource Plugins](https://github.com/ryotarai/itamae/wiki/Resource-Plugins)
