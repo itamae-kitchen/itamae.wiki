@@ -11,6 +11,7 @@ $ cat node.json
 ```
 $ cat template.erb
 <%= node[:name] %>
+```
 
 ```
 $ cat recipe.rb
