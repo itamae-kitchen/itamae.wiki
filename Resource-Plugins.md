@@ -1,0 +1,5 @@
+You can create external resources.
+
+- The class should be `::Itamae::Plugin::Resource::FooBar`
+- It can be used as `foo_bar` resource.
+- Usually, resource class inherits `::Itamae::Resource::Base`.
