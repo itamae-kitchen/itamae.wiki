@@ -6,12 +6,20 @@ Example
 ```
 $ cat node.json
 {"name": "app-1"}
+```
+
+```
 $ cat template.erb
 <%= node[:name] %>
+
+```
 $ cat recipe.rb
 execute "hostname #{node[:name]}"
 template "/path/to/dest" do
   source "template.erb"
 end
+```
+
+```
 $ itamae --node-json node.json recipe.rb
 ```
