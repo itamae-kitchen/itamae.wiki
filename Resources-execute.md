@@ -3,7 +3,7 @@ This resource executes a command.
 ## Example
 
 ```ruby
-execute "create a empty file" do
+execute "create an empty file" do
   command "touch /path/to/file"
   not_if "test -e /path/to/file"
 end
