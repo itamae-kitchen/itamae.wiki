@@ -22,5 +22,5 @@ end
 ```
 
 ```
-$ itamae --node-json node.json recipe.rb
+$ itamae local --node-json node.json recipe.rb
 ```
