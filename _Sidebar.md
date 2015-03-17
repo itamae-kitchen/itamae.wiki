@@ -6,3 +6,4 @@
 - Plugins
   - [Recipe Plugins](https://github.com/ryotarai/itamae/wiki/Recipe-Plugins)
   - [Resource Plugins](https://github.com/ryotarai/itamae/wiki/Resource-Plugins)
+- [Best Practice](https://github.com/ryotarai/itamae/wiki/Best-Practice)
