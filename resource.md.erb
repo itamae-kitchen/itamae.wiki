@@ -1,1 +1,18 @@
-# <%= name %> resource
+## Attributes
+
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Value</th>
+    <th>Default</th>
+    <th>Required</th>
+  </tr>
+  <%- attributes.each do |attr_name, attr| -%>
+    <tr>
+      <td>`<%= attr_name %>`</td>
+      <td><%= attr[:type].is_a?(Array) ? "one of #{attr[:type].join(', ')}" : attr[:type] %></td>
+      <td><%= (attr[:default_name] && "(name of resource)") || (attr[:default] && "`#{attr[:default].inspect}`") || "(no default)" %></td>
+      <td><%= attr[:required] ? "Yes" : "No" %></td>
+    </tr>
+  <% end %>
+</table>
