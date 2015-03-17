@@ -1,3 +1,9 @@
+## Actions
+
+- install
+- upgrade
+- nothing
+
 ## Attributes
 
 <table>
@@ -8,40 +14,40 @@
     <th>Required</th>
   </tr>
     <tr>
-      <td>`action`</td>
+      <td><code>action</code></td>
       <td>one of Symbol, Array</td>
-      <td>`:install`</td>
+      <td><code>:install</code></td>
       <td>Yes</td>
     </tr>
-      <tr>
-      <td>`user`</td>
+    <tr>
+      <td><code>user</code></td>
       <td>String</td>
       <td>(no default)</td>
       <td>No</td>
     </tr>
-      <tr>
-      <td>`package_name`</td>
+    <tr>
+      <td><code>package_name</code></td>
       <td>String</td>
       <td>(name of resource)</td>
       <td>No</td>
     </tr>
-      <tr>
-      <td>`gem_binary`</td>
+    <tr>
+      <td><code>gem_binary</code></td>
       <td>String</td>
-      <td>`"gem"`</td>
+      <td><code>"gem"</code></td>
       <td>No</td>
     </tr>
-      <tr>
-      <td>`version`</td>
-      <td>String</td>
-      <td>(no default)</td>
-      <td>No</td>
-    </tr>
-      <tr>
-      <td>`source`</td>
+    <tr>
+      <td><code>version</code></td>
       <td>String</td>
       <td>(no default)</td>
       <td>No</td>
     </tr>
-  
+    <tr>
+      <td><code>source</code></td>
+      <td>String</td>
+      <td>(no default)</td>
+      <td>No</td>
+    </tr>
 </table>
+

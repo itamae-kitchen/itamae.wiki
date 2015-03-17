@@ -1,3 +1,8 @@
+## Actions
+
+- create
+- nothing
+
 ## Attributes
 
 <table>
@@ -8,28 +13,28 @@
     <th>Required</th>
   </tr>
     <tr>
-      <td>`action`</td>
+      <td><code>action</code></td>
       <td>one of Symbol, Array</td>
-      <td>`:create`</td>
+      <td><code>:create</code></td>
       <td>Yes</td>
     </tr>
-      <tr>
-      <td>`user`</td>
+    <tr>
+      <td><code>user</code></td>
       <td>String</td>
       <td>(no default)</td>
       <td>No</td>
     </tr>
-      <tr>
-      <td>`link`</td>
+    <tr>
+      <td><code>link</code></td>
       <td>String</td>
       <td>(name of resource)</td>
       <td>No</td>
     </tr>
-      <tr>
-      <td>`to`</td>
+    <tr>
+      <td><code>to</code></td>
       <td>String</td>
       <td>(no default)</td>
       <td>Yes</td>
     </tr>
-  
 </table>
+

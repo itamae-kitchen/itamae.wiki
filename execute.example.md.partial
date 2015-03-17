@@ -1,0 +1,6 @@
+```ruby
+execute "create an empty file" do
+  command "touch /path/to/file"
+  not_if "test -e /path/to/file"
+end
+```

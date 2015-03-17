@@ -1,3 +1,8 @@
+## Actions
+
+- sync
+- nothing
+
 ## Attributes
 
 <table>
@@ -8,34 +13,34 @@
     <th>Required</th>
   </tr>
     <tr>
-      <td>`action`</td>
+      <td><code>action</code></td>
       <td>one of Symbol, Array</td>
-      <td>`:sync`</td>
+      <td><code>:sync</code></td>
       <td>Yes</td>
     </tr>
-      <tr>
-      <td>`user`</td>
+    <tr>
+      <td><code>user</code></td>
       <td>String</td>
       <td>(no default)</td>
       <td>No</td>
     </tr>
-      <tr>
-      <td>`destination`</td>
+    <tr>
+      <td><code>destination</code></td>
       <td>String</td>
       <td>(name of resource)</td>
       <td>No</td>
     </tr>
-      <tr>
-      <td>`repository`</td>
+    <tr>
+      <td><code>repository</code></td>
       <td>String</td>
       <td>(no default)</td>
       <td>Yes</td>
     </tr>
-      <tr>
-      <td>`revision`</td>
+    <tr>
+      <td><code>revision</code></td>
       <td>String</td>
       <td>(no default)</td>
       <td>No</td>
     </tr>
-  
 </table>
+

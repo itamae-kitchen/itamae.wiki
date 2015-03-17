@@ -1,3 +1,9 @@
+## Actions
+
+- install
+- remove
+- nothing
+
 ## Attributes
 
 <table>
@@ -8,34 +14,34 @@
     <th>Required</th>
   </tr>
     <tr>
-      <td>`action`</td>
+      <td><code>action</code></td>
       <td>one of Symbol, Array</td>
-      <td>`:install`</td>
+      <td><code>:install</code></td>
       <td>Yes</td>
     </tr>
-      <tr>
-      <td>`user`</td>
+    <tr>
+      <td><code>user</code></td>
       <td>String</td>
       <td>(no default)</td>
       <td>No</td>
     </tr>
-      <tr>
-      <td>`name`</td>
+    <tr>
+      <td><code>name</code></td>
       <td>String</td>
       <td>(name of resource)</td>
       <td>No</td>
     </tr>
-      <tr>
-      <td>`version`</td>
+    <tr>
+      <td><code>version</code></td>
       <td>String</td>
       <td>(no default)</td>
       <td>No</td>
     </tr>
-      <tr>
-      <td>`options`</td>
+    <tr>
+      <td><code>options</code></td>
       <td>String</td>
       <td>(no default)</td>
       <td>No</td>
     </tr>
-  
 </table>
+

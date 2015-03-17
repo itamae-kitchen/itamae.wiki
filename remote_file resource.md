@@ -1,3 +1,9 @@
+## Actions
+
+- create
+- delete
+- nothing
+
 ## Attributes
 
 <table>
@@ -8,52 +14,52 @@
     <th>Required</th>
   </tr>
     <tr>
-      <td>`action`</td>
+      <td><code>action</code></td>
       <td>one of Symbol, Array</td>
-      <td>`:create`</td>
+      <td><code>:create</code></td>
       <td>Yes</td>
     </tr>
-      <tr>
-      <td>`user`</td>
+    <tr>
+      <td><code>user</code></td>
       <td>String</td>
       <td>(no default)</td>
       <td>No</td>
     </tr>
-      <tr>
-      <td>`path`</td>
+    <tr>
+      <td><code>path</code></td>
       <td>String</td>
       <td>(name of resource)</td>
       <td>No</td>
     </tr>
-      <tr>
-      <td>`content`</td>
+    <tr>
+      <td><code>content</code></td>
       <td>String</td>
-      <td>`""`</td>
+      <td><code>""</code></td>
       <td>No</td>
     </tr>
-      <tr>
-      <td>`mode`</td>
-      <td>String</td>
-      <td>(no default)</td>
-      <td>No</td>
-    </tr>
-      <tr>
-      <td>`owner`</td>
+    <tr>
+      <td><code>mode</code></td>
       <td>String</td>
       <td>(no default)</td>
       <td>No</td>
     </tr>
-      <tr>
-      <td>`group`</td>
+    <tr>
+      <td><code>owner</code></td>
       <td>String</td>
       <td>(no default)</td>
       <td>No</td>
     </tr>
-      <tr>
-      <td>`source`</td>
+    <tr>
+      <td><code>group</code></td>
+      <td>String</td>
+      <td>(no default)</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td><code>source</code></td>
       <td>one of String, Symbol</td>
-      <td>`:auto`</td>
+      <td><code>:auto</code></td>
       <td>No</td>
     </tr>
-  
 </table>
+

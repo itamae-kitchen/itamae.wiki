@@ -1,3 +1,8 @@
+## Actions
+
+- run
+- nothing
+
 ## Attributes
 
 <table>
@@ -8,28 +13,37 @@
     <th>Required</th>
   </tr>
     <tr>
-      <td>`action`</td>
+      <td><code>action</code></td>
       <td>one of Symbol, Array</td>
-      <td>`:run`</td>
+      <td><code>:run</code></td>
       <td>Yes</td>
     </tr>
-      <tr>
-      <td>`user`</td>
+    <tr>
+      <td><code>user</code></td>
       <td>String</td>
       <td>(no default)</td>
       <td>No</td>
     </tr>
-      <tr>
-      <td>`command`</td>
+    <tr>
+      <td><code>command</code></td>
       <td>String</td>
       <td>(name of resource)</td>
       <td>No</td>
     </tr>
-      <tr>
-      <td>`cwd`</td>
+    <tr>
+      <td><code>cwd</code></td>
       <td>String</td>
       <td>(no default)</td>
       <td>No</td>
     </tr>
-  
 </table>
+
+## Example
+
+```ruby
+execute "create an empty file" do
+  command "touch /path/to/file"
+  not_if "test -e /path/to/file"
+end
+```
+

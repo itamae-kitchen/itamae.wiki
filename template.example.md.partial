@@ -1,0 +1,19 @@
+```ruby
+# template.erb
+Hello, <%= @message %>
+```
+
+```ruby
+# recipe
+template "/path/to/dest" do
+  action :create
+  source "template.erb"
+  variables(message: "World")
+end
+```
+
+/path/to/dest will be:
+
+```
+Hello, World
+```

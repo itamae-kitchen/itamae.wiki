@@ -1,3 +1,9 @@
+## Actions
+
+<%- actions.each do |action| -%>
+- <%= action %>
+<%- end -%>
+
 ## Attributes
 
 <table>
@@ -9,10 +15,19 @@
   </tr>
   <%- attributes.each do |attr_name, attr| -%>
     <tr>
-      <td>`<%= attr_name %>`</td>
+      <td><code><%= attr_name %></code></td>
       <td><%= attr[:type].is_a?(Array) ? "one of #{attr[:type].join(', ')}" : attr[:type] %></td>
-      <td><%= (attr[:default_name] && "(name of resource)") || (attr[:default] && "`#{attr[:default].inspect}`") || "(no default)" %></td>
+      <td><%= (attr[:default_name] && "(name of resource)") || (attr[:default] && "<code>#{attr[:default].inspect}</code>") || "(no default)" %></td>
       <td><%= attr[:required] ? "Yes" : "No" %></td>
     </tr>
-  <% end %>
+  <%- end -%>
 </table>
+
+<%- 
+  example_file = "#{name}.example.md.partial"
+  if File.exist?(example_file)
+-%>
+## Example
+
+<%= File.read(example_file) %>
+<%- end -%>

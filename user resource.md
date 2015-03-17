@@ -1,3 +1,8 @@
+## Actions
+
+- create
+- nothing
+
 ## Attributes
 
 <table>
@@ -8,52 +13,52 @@
     <th>Required</th>
   </tr>
     <tr>
-      <td>`action`</td>
+      <td><code>action</code></td>
       <td>one of Symbol, Array</td>
-      <td>`:create`</td>
+      <td><code>:create</code></td>
       <td>Yes</td>
     </tr>
-      <tr>
-      <td>`user`</td>
+    <tr>
+      <td><code>user</code></td>
       <td>String</td>
       <td>(no default)</td>
       <td>No</td>
     </tr>
-      <tr>
-      <td>`username`</td>
+    <tr>
+      <td><code>username</code></td>
       <td>String</td>
       <td>(name of resource)</td>
       <td>No</td>
     </tr>
-      <tr>
-      <td>`gid`</td>
+    <tr>
+      <td><code>gid</code></td>
       <td>one of Integer, String</td>
       <td>(no default)</td>
       <td>No</td>
     </tr>
-      <tr>
-      <td>`home`</td>
+    <tr>
+      <td><code>home</code></td>
       <td>String</td>
       <td>(no default)</td>
       <td>No</td>
     </tr>
-      <tr>
-      <td>`password`</td>
+    <tr>
+      <td><code>password</code></td>
       <td>String</td>
       <td>(no default)</td>
       <td>No</td>
     </tr>
-      <tr>
-      <td>`system_user`</td>
+    <tr>
+      <td><code>system_user</code></td>
       <td>one of TrueClass, FalseClass</td>
       <td>(no default)</td>
       <td>No</td>
     </tr>
-      <tr>
-      <td>`uid`</td>
+    <tr>
+      <td><code>uid</code></td>
       <td>Integer</td>
       <td>(no default)</td>
       <td>No</td>
     </tr>
-  
 </table>
+
