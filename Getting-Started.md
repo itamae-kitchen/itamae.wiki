@@ -16,7 +16,7 @@ $ bundle
 Or install it yourself as:
 
 ```
-$ gem install serverspec
+$ gem install itamae
 ```
 
 ## Getting Started
