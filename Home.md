@@ -1,5 +1,6 @@
 Welcome to the itamae wiki!
 
+- [Getting Started](https://github.com/ryotarai/itamae/wiki/Getting-Started)
 - How to write recipes
   - [Resources](https://github.com/ryotarai/itamae/wiki/Resources)
   - [Definitions](https://github.com/ryotarai/itamae/wiki/Definitions)
