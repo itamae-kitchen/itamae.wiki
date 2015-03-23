@@ -1,3 +1,4 @@
+- [Getting Started](https://github.com/itamae-kitchen/itamae/wiki/Getting-Started)
 - [Resources](https://github.com/ryotarai/itamae/wiki/Resources)
 - [Definitions](https://github.com/ryotarai/itamae/wiki/Definitions)
 - [Including Recipes](https://github.com/ryotarai/itamae/wiki/Including-Recipes)
