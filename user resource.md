@@ -60,5 +60,15 @@
       <td>(no default)</td>
       <td>No</td>
     </tr>
+    <tr>
+      <td><code>shell</code></td>
+      <td>String</td>
+      <td>(no default)</td>
+      <td>No</td>
+    </tr>
 </table>
 
+
+***
+
+_Do not edit this page because this is generated automatically_

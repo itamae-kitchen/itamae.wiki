@@ -31,3 +31,7 @@ All resource types have the following common attributes.
 - `user`
   - String
   - If you specified this, commands related with the resource will be executed as the user.
+
+***
+
+_Do not edit this page because this is generated automatically_
