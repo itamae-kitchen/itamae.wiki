@@ -94,4 +94,4 @@ Hello, World
 
 ***
 
-_Do not edit this page because this is generated automatically_
+_Do not edit this page because this is generated automatically with Itamae v1.2.13_
