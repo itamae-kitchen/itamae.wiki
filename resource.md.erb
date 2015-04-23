@@ -17,7 +17,20 @@
     <tr>
       <td><code><%= attr_name %></code></td>
       <td><%= attr[:type].is_a?(Array) ? "one of #{attr[:type].join(', ')}" : attr[:type] %></td>
-      <td><%= (attr[:default_name] && "(name of resource)") || (attr[:default] && "<code>#{attr[:default].inspect}</code>") || "(no default)" %></td>
+      <%- 
+        default = if attr[:default_name]
+                    "(name of resource)"
+                  elsif attr[:default]
+                    if attr[:default].is_a?(Proc)
+                      "<code>Proc</code>"
+                    else
+                      "<code>#{attr[:default].inspect}</code>"
+                    end
+                  else
+                    "(no default)"
+                  end
+      -%>
+      <td><%= default %></td>
       <td><%= attr[:required] ? "Yes" : "No" %></td>
     </tr>
   <%- end -%>

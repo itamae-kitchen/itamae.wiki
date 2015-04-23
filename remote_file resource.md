@@ -2,6 +2,7 @@
 
 - create
 - delete
+- edit
 - nothing
 
 ## Attributes
@@ -56,6 +57,12 @@
       <td>No</td>
     </tr>
     <tr>
+      <td><code>block</code></td>
+      <td>Proc</td>
+      <td><code>Proc</code></td>
+      <td>No</td>
+    </tr>
+    <tr>
       <td><code>source</code></td>
       <td>one of String, Symbol</td>
       <td><code>:auto</code></td>
@@ -66,4 +73,4 @@
 
 ***
 
-_Do not edit this page because this is generated automatically with Itamae v1.2.13_
+_Do not edit this page because this is generated automatically with Itamae v1.2.14_

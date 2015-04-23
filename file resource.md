@@ -2,6 +2,7 @@
 
 - create
 - delete
+- edit
 - nothing
 
 ## Attributes
@@ -55,9 +56,30 @@
       <td>(no default)</td>
       <td>No</td>
     </tr>
+    <tr>
+      <td><code>block</code></td>
+      <td>Proc</td>
+      <td><code>Proc</code></td>
+      <td>No</td>
+    </tr>
 </table>
+
+## Example
+
+### `edit` action
+
+```ruby
+# recipe
+file "/path/to/file" do
+  action :edit
+  block do |content|
+    content.gsub!("world", "Itamae")
+  end
+end
+```
+
 
 
 ***
 
-_Do not edit this page because this is generated automatically with Itamae v1.2.13_
+_Do not edit this page because this is generated automatically with Itamae v1.2.14_
