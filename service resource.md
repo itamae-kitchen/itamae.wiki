@@ -35,9 +35,15 @@
       <td>(name of resource)</td>
       <td>No</td>
     </tr>
+    <tr>
+      <td><code>provider</code></td>
+      <td>Symbol</td>
+      <td>(no default)</td>
+      <td>No</td>
+    </tr>
 </table>
 
 
 ***
 
-_Do not edit this page because this is generated automatically with Itamae v1.2.14_
+_Do not edit this page because this is generated automatically with Itamae v1.2.18_
