@@ -4,3 +4,27 @@ You can run commands in a recipe by `run_command`. This method returns an instan
 
 ## Example
 
+```ruby
+# recipe.rb
+
+result = run_command("echo -n Hello")
+result.stdout == "Hello"
+result.exit_status == 0
+
+define :run_command_in_definition do
+  # You can use run_command in definition block
+  run_command("echo -n Hello")
+end
+
+execute "echo Hello" do
+  # You can use run_command in resource block
+  run_command("echo -n Hello")
+end
+
+local_ruby_block 'execute run_command' do
+  # You can use run_command with local_ruby_block
+  block do
+    run_command("echo -n Hello")
+  end
+end
+```
