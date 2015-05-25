@@ -7,6 +7,7 @@ You can run commands in a recipe by `run_command`. This method returns an instan
 ```ruby
 # recipe.rb
 
+# You can use run_command in a recipe
 result = run_command("echo -n Hello")
 result.stdout == "Hello"
 result.exit_status == 0
