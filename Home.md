@@ -6,7 +6,8 @@ Welcome to the itamae wiki!
   - [Definitions](https://github.com/ryotarai/itamae/wiki/Definitions)
   - [Including Recipes](https://github.com/ryotarai/itamae/wiki/Including-Recipes)
   - [Node Attributes](https://github.com/ryotarai/itamae/wiki/Node-Attributes)
-  - [Ohai Integration](https://github.com/ryotarai/itamae/wiki/Ohai-Integration)
+  - [run_command](https://github.com/itamae-kitchen/itamae/wiki/run_command)
+  - [Host Inventory](http://serverspec.org/host_inventory.html)
 - Plugins
   - [Recipe Plugins](https://github.com/ryotarai/itamae/wiki/Recipe-Plugins)
   - [Resource Plugins](https://github.com/ryotarai/itamae/wiki/Resource-Plugins)
