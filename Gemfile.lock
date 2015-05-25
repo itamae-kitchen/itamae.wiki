@@ -3,7 +3,7 @@ GEM
   specs:
     ansi (1.5.0)
     hashie (3.4.1)
-    itamae (1.2.18)
+    itamae (1.2.19)
       ansi
       hashie
       schash (~> 0.1.0)
