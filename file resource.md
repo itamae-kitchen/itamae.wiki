@@ -82,4 +82,4 @@ end
 
 ***
 
-_Do not edit this page because this is generated automatically with Itamae v1.2.19_
+_Do not edit this page because this is generated automatically with Itamae v1.3.0_
