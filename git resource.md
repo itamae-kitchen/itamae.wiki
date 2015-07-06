@@ -42,9 +42,15 @@
       <td>(no default)</td>
       <td>No</td>
     </tr>
+    <tr>
+      <td><code>recursive</code></td>
+      <td></td>
+      <td>(no default)</td>
+      <td>No</td>
+    </tr>
 </table>
 
 
 ***
 
-_Do not edit this page because this is generated automatically with Itamae v1.3.1_
+_Do not edit this page because this is generated automatically with Itamae v1.3.2_

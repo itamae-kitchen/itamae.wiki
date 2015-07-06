@@ -54,4 +54,4 @@
 
 ***
 
-_Do not edit this page because this is generated automatically with Itamae v1.3.1_
+_Do not edit this page because this is generated automatically with Itamae v1.3.2_
