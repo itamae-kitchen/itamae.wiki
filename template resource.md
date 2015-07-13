@@ -35,7 +35,7 @@
     <tr>
       <td><code>content</code></td>
       <td>String</td>
-      <td><code>""</code></td>
+      <td>(no default)</td>
       <td>No</td>
     </tr>
     <tr>
@@ -101,4 +101,4 @@ Hello, World
 
 ***
 
-_Do not edit this page because this is generated automatically with Itamae v1.3.2_
+_Do not edit this page because this is generated automatically with Itamae v1.3.5_
