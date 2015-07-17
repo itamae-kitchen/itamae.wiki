@@ -30,6 +30,12 @@
       <td>No</td>
     </tr>
     <tr>
+      <td><code>cwd</code></td>
+      <td>String</td>
+      <td>(no default)</td>
+      <td>No</td>
+    </tr>
+    <tr>
       <td><code>name</code></td>
       <td>String</td>
       <td>(name of resource)</td>
@@ -46,4 +52,4 @@
 
 ***
 
-_Do not edit this page because this is generated automatically with Itamae v1.3.5_
+_Do not edit this page because this is generated automatically with Itamae v1.4.0_

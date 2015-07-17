@@ -34,4 +34,4 @@ All resource types have the following common attributes.
 
 ***
 
-_Do not edit this page because this is generated automatically with Itamae v1.3.5_
+_Do not edit this page because this is generated automatically with Itamae v1.4.0_
