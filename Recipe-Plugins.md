@@ -15,7 +15,8 @@ gem 'itamae-plugin-recipe-nginx'
 Then, you can load the recipe file in gems by `include_recipe`
 
 ```ruby
-# To include recipe at lib/itamae/plugin/recipe/nginx.rb
+# To include recipe at lib/itamae/plugin/recipe/nginx/default.rb or lib/itamae/plugin/recipe/nginx.rb
+# default.rb is preferred location but it requires Itamae v1.5.2 or later
 include_recipe 'nginx'
 
 # To include recipe at lib/itamae/plugin/recipe/nginx/debug.rb
