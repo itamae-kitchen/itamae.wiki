@@ -39,7 +39,7 @@
     </tr>
     <tr>
       <td><code>gem_binary</code></td>
-      <td>String</td>
+      <td>one of String, Array</td>
       <td><code>"gem"</code></td>
       <td>No</td>
     </tr>
@@ -60,4 +60,4 @@
 
 ***
 
-_Do not edit this page because this is generated automatically with Itamae v1.4.0_
+_Do not edit this page because this is generated automatically with Itamae v1.6.3_
