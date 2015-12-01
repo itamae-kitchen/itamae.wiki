@@ -23,4 +23,4 @@ install_and_enable_package 'nginx' do
 end
 ```
 
-Note that a `define` should be done before using it.
+Note that a `define` should be done before using the defined resource.
