@@ -1,19 +1,19 @@
 ## Resource Type
 
-- [directory resource](https://github.com/ryotarai/itamae/wiki/directory-resource)
-- [execute resource](https://github.com/ryotarai/itamae/wiki/execute-resource)
-- [file resource](https://github.com/ryotarai/itamae/wiki/file-resource)
-- [gem_package resource](https://github.com/ryotarai/itamae/wiki/gem_package-resource)
-- [git resource](https://github.com/ryotarai/itamae/wiki/git-resource)
-- [group resource](https://github.com/ryotarai/itamae/wiki/group-resource)
-- [link resource](https://github.com/ryotarai/itamae/wiki/link-resource)
-- [local_ruby_block resource](https://github.com/ryotarai/itamae/wiki/local_ruby_block-resource)
-- [package resource](https://github.com/ryotarai/itamae/wiki/package-resource)
-- [remote_directory resource](https://github.com/ryotarai/itamae/wiki/remote_directory-resource)
-- [remote_file resource](https://github.com/ryotarai/itamae/wiki/remote_file-resource)
-- [service resource](https://github.com/ryotarai/itamae/wiki/service-resource)
-- [template resource](https://github.com/ryotarai/itamae/wiki/template-resource)
-- [user resource](https://github.com/ryotarai/itamae/wiki/user-resource)
+- [directory resource](https://github.com/itamae-kitchen/itamae/wiki/directory-resource)
+- [execute resource](https://github.com/itamae-kitchen/itamae/wiki/execute-resource)
+- [file resource](https://github.com/itamae-kitchen/itamae/wiki/file-resource)
+- [gem_package resource](https://github.com/itamae-kitchen/itamae/wiki/gem_package-resource)
+- [git resource](https://github.com/itamae-kitchen/itamae/wiki/git-resource)
+- [group resource](https://github.com/itamae-kitchen/itamae/wiki/group-resource)
+- [link resource](https://github.com/itamae-kitchen/itamae/wiki/link-resource)
+- [local_ruby_block resource](https://github.com/itamae-kitchen/itamae/wiki/local_ruby_block-resource)
+- [package resource](https://github.com/itamae-kitchen/itamae/wiki/package-resource)
+- [remote_directory resource](https://github.com/itamae-kitchen/itamae/wiki/remote_directory-resource)
+- [remote_file resource](https://github.com/itamae-kitchen/itamae/wiki/remote_file-resource)
+- [service resource](https://github.com/itamae-kitchen/itamae/wiki/service-resource)
+- [template resource](https://github.com/itamae-kitchen/itamae/wiki/template-resource)
+- [user resource](https://github.com/itamae-kitchen/itamae/wiki/user-resource)
 
 ## Common Attributes
 

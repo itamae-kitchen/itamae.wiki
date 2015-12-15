@@ -4,4 +4,4 @@ You can create external resources.
 - It can be used as `foo_bar` resource.
 - Usually, resource class inherits `::Itamae::Resource::Base`.
 
-You can see resource implementations in [lib/itamae/resource](https://github.com/ryotarai/itamae/tree/master/lib/itamae/resource)
+You can see resource implementations in [lib/itamae/resource](https://github.com/itamae-kitchen/itamae/tree/master/lib/itamae/resource)

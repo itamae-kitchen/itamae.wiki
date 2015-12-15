@@ -8,4 +8,4 @@ include_recipe "/path/to/recipe.rb"
 include_recipe "../recipe.rb"
 ```
 
-[You can also include recipes in rubygems.](https://github.com/ryotarai/itamae/wiki/Recipe-Plugins)
+[You can also include recipes in rubygems.](https://github.com/itamae-kitchen/itamae/wiki/Recipe-Plugins)
