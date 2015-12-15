@@ -6,6 +6,7 @@
 - [gem_package resource](https://github.com/itamae-kitchen/itamae/wiki/gem_package-resource)
 - [git resource](https://github.com/itamae-kitchen/itamae/wiki/git-resource)
 - [group resource](https://github.com/itamae-kitchen/itamae/wiki/group-resource)
+- [http_request resource](https://github.com/itamae-kitchen/itamae/wiki/http_request-resource)
 - [link resource](https://github.com/itamae-kitchen/itamae/wiki/link-resource)
 - [local_ruby_block resource](https://github.com/itamae-kitchen/itamae/wiki/local_ruby_block-resource)
 - [package resource](https://github.com/itamae-kitchen/itamae/wiki/package-resource)
@@ -34,4 +35,4 @@ All resource types have the following common attributes.
 
 ***
 
-_Do not edit this page because this is generated automatically with Itamae v1.6.3_
+_Do not edit this page because this is generated automatically with Itamae v1.9.0_

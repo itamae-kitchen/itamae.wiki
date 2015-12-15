@@ -68,4 +68,4 @@ end
 
 ***
 
-_Do not edit this page because this is generated automatically with Itamae v1.6.3_
+_Do not edit this page because this is generated automatically with Itamae v1.9.0_
