@@ -2,6 +2,7 @@
 
 - install
 - upgrade
+- uninstall
 - nothing
 
 ## Attributes
