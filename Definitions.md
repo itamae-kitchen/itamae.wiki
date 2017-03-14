@@ -4,8 +4,9 @@ You can define _definition_ with a collection of multiple resources, like:
 
 ```ruby
 define :install_and_enable_package, version: nil do
+  v = params[:version]
   package params[:name] do
-    version params[:version] if params[:version]
+    version v if v
     action :install
   end
 
