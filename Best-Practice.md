@@ -36,8 +36,7 @@ template "/etc/nginx/conf.d/dynamic.conf"
 `roles/web.rb`:
 
 ```ruby
-include_recipe "../cookbooks/nginx/default.rb"
-# In the future, "default.rb" can be omitted.
+include_recipe "../cookbooks/nginx"
 ```
 
 Then, you can provision your server:
