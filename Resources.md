@@ -32,6 +32,9 @@ All resource types have the following common attributes.
 - `user`
   - String
   - If you specified this, commands related with the resource will be executed as the user.
+- `notifies`
+  - action as a Symbol or Array, resource_desc as a String, optional: timing as a Symbol
+  - valid timing values: `delay ` (default), `immediately`
 
 ***
 
