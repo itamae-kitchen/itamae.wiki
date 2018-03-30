@@ -29,6 +29,12 @@ All resource types have the following common attributes.
 - `not_if`
   - String
   - If `not_if` command exits with zero status, the resource will not be executed.
+- `notifies`
+  - `notifies :action, resource_type[resource_name]", timing: :delayed` (`timing: :delayed` is a default value)
+  - `notifies :action, resource_type[resource_name]", timing: :immediately`
+- `subscribes`
+  - `subscribes :action, resource_type[resource_name]", timing: :delayed` (`timing: :delayed` is a default value)
+  - `subscribes :action, resource_type[resource_name]", timing: :immediately`
 - `user`
   - String
   - If you specified this, commands related with the resource will be executed as the user.
