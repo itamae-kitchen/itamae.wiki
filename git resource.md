@@ -50,7 +50,13 @@
     </tr>
     <tr>
       <td><code>recursive</code></td>
-      <td></td>
+      <td>one of TrueClass, FalseClass</td>
+      <td>(no default)</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td><code>depth</code></td>
+      <td>Integer</td>
       <td>(no default)</td>
       <td>No</td>
     </tr>
@@ -59,4 +65,4 @@
 
 ***
 
-_Do not edit this page because this is generated automatically with Itamae v1.9.0_
+_Do not edit this page because this is generated automatically with Itamae v1.10.6_

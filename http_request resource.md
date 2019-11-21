@@ -1,8 +1,10 @@
 ## Actions
 
-- create
+- put
+- post
+- options
+- get
 - delete
-- edit
 - nothing
 
 ## Attributes
@@ -17,7 +19,7 @@
     <tr>
       <td><code>action</code></td>
       <td>one of Symbol, Array</td>
-      <td><code>:create</code></td>
+      <td><code>:get</code></td>
       <td>Yes</td>
     </tr>
     <tr>
@@ -75,6 +77,18 @@
       <td>No</td>
     </tr>
     <tr>
+      <td><code>message</code></td>
+      <td>String</td>
+      <td><code>""</code></td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td><code>redirect_limit</code></td>
+      <td>Integer</td>
+      <td><code>10</code></td>
+      <td>No</td>
+    </tr>
+    <tr>
       <td><code>url</code></td>
       <td>String</td>
       <td>(no default)</td>
@@ -85,4 +99,4 @@
 
 ***
 
-_Do not edit this page because this is generated automatically with Itamae v1.9.0_
+_Do not edit this page because this is generated automatically with Itamae v1.10.6_

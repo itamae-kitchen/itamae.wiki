@@ -1,7 +1,7 @@
 ## Actions
 
-- create
 - delete
+- create
 - nothing
 
 ## Attributes
@@ -66,4 +66,4 @@
 
 ***
 
-_Do not edit this page because this is generated automatically with Itamae v1.9.0_
+_Do not edit this page because this is generated automatically with Itamae v1.10.6_

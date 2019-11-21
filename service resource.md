@@ -1,11 +1,11 @@
 ## Actions
 
-- start
-- stop
-- restart
 - reload
+- stop
 - enable
 - disable
+- start
+- restart
 - nothing
 
 ## Attributes
@@ -52,4 +52,4 @@
 
 ***
 
-_Do not edit this page because this is generated automatically with Itamae v1.9.0_
+_Do not edit this page because this is generated automatically with Itamae v1.10.6_
