@@ -1,0 +1,5 @@
+```ruby
+link "/path/of/destination"  do
+  to "/path/of/source"
+end
+```
