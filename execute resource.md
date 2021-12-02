@@ -50,4 +50,4 @@ end
 
 ***
 
-_Do not edit this page because this is generated automatically with Itamae v1.10.6_
+_Do not edit this page because this is generated automatically with Itamae v1.12.3_

@@ -1,8 +1,8 @@
 ## Actions
 
-- create
 - delete
 - edit
+- create
 - nothing
 
 ## Attributes
@@ -41,6 +41,12 @@
     <tr>
       <td><code>content</code></td>
       <td>String</td>
+      <td>(no default)</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td><code>sensitive</code></td>
+      <td></td>
       <td>(no default)</td>
       <td>No</td>
     </tr>
@@ -107,4 +113,4 @@ Hello, World
 
 ***
 
-_Do not edit this page because this is generated automatically with Itamae v1.10.6_
+_Do not edit this page because this is generated automatically with Itamae v1.12.3_

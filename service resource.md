@@ -1,11 +1,11 @@
 ## Actions
 
-- reload
-- stop
-- enable
-- disable
 - start
+- stop
+- reload
 - restart
+- disable
+- enable
 - nothing
 
 ## Attributes
@@ -49,7 +49,14 @@
     </tr>
 </table>
 
+## Example
+
+```ruby
+service 'nginx' do
+  action [:enable, :start]
+end
+
 
 ***
 
-_Do not edit this page because this is generated automatically with Itamae v1.10.6_
+_Do not edit this page because this is generated automatically with Itamae v1.12.3_
