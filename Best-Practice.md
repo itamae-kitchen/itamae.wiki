@@ -1,4 +1,4 @@
-Itamae doesn't force users to use on a specific way. This is just recommendation.
+Itamae doesn't force users to use on a specific way. This is just a recommendation.
 
 ## Directory Structure
 
