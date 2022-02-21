@@ -33,7 +33,7 @@ service 'nginx' do
 end
 ```
 
-And then excute `itamae` command to apply a recipe to a local machine.
+And then execute `itamae` command to apply a recipe to a local machine.
 
 ```
 $ itamae local recipe.rb
@@ -47,8 +47,7 @@ $ itamae local recipe.rb
  INFO :       action: start
 ```
 
-Or you can apply a recipe to a remote machine by `itamae ssh`.
-
+Or, you can apply a recipe to a remote machine by `itamae ssh`. Itamae can ask you for your sudo credentials if needed.
 
 ```
 $ itamae ssh --host host001.example.jp recipe.rb
